@@ -1,0 +1,60 @@
+GIT - RESUMEN PARA PRINCIPIANTES
+
+¿Qué es Git?
+Sistema de control de versiones para guardar cambios en código y colaborar.
+
+Configuración inicial:
+git config --global user.name "Tu Nombre"
+git config --global user.email "[tu@email.com](mailto:tu@email.com)"
+
+Crear repositorio:
+git init
+
+Clonar repositorio:
+git clone URL
+
+Flujo básico:
+git status           # ver estado
+git add .            # agregar cambios
+git commit -m "msg"  # guardar cambios
+
+Ramas:
+git branch                   # ver ramas
+git checkout -b nueva-rama   # crear y cambiar
+git checkout main            # volver a principal
+
+Merge (unir ramas):
+git merge nueva-rama
+
+Subir a GitHub:
+git remote add origin URL
+git branch -M main
+git push -u origin main
+
+Flujo típico:
+git pull origin main
+git checkout -b feature
+
+# hacer cambios
+
+git add .
+git commit -m "cambio"
+git push origin feature
+
+Comandos clave:
+git init
+git clone
+git status
+git add .
+git commit -m "msg"
+git push
+git pull
+git branch
+git checkout -b rama
+git merge rama
+
+Consejos:
+
+* Haz commits pequeños
+* Usa mensajes claros
+* Usa ramas para probar cambios
